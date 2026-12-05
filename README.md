@@ -5,7 +5,7 @@
 ![](https://img.shields.io/github/contributors/Coloryr/ColorMC)
 ![](https://img.shields.io/github/commit-activity/y/Coloryr/ColorMC)
 
-**本项目停止添加新功能，新功能将会在迭代产品[ModernMinecraftLauncher](https://github.com/Coloryr/ModernMinecraftLauncher)中添加**
+**本项目停止开发，请转到新项目[ModernMinecraftLauncher](https://github.com/Coloryr/ModernMinecraftLauncher)**
 
 一个全平台Minecraft PC启动器
 
